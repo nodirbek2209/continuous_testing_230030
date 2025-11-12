@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest -c jest.config.cjs --passWithNoTests",
+    "test": "jest --passWithNoTests",
     "lint": "eslint ."
   },
   "keywords": [],
